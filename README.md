@@ -5,7 +5,8 @@
 
 
 # OUTPUT:
-![Uploading image.png…]()
+<img width="1095" height="765" alt="image" src="https://github.com/user-attachments/assets/c63b6608-5a72-4c2f-888f-82583a751f2b" />
+
 
 
 
